@@ -140,7 +140,7 @@ Permite calcular el IMC**
 ###Creación del archivo Consejos.html 
 **Muestra consejos**
 
-<img width="1896" height="950" alt="image" src="https://github.com/user-attachments/assets/af8250c5-5952-4e48-bb7a-f91f08cef4ca" />
+<img width="1895" height="950" alt="image" src="https://github.com/user-attachments/assets/25cf1b05-1ce8-464b-9968-fa13bb74f3a0" />
 
 
 ###Creación del archivo Ayuda.php
