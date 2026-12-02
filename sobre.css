@@ -1,0 +1,292 @@
+
+/* ==============================
+   PÁGINA ¿QUIÉNES SOMOS?
+================================ */
+
+.Sobre {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 35px 25px;
+    font-family: Arial, sans-serif;
+    color: #23445c;
+}
+
+/* PORTADA */
+
+.PortadaSobre {
+    background: linear-gradient(135deg, #07518b, #00b5a5);
+    color: white;
+    text-align: center;
+    padding: 65px 35px;
+    border-radius: 22px;
+    margin-bottom: 45px;
+    box-shadow: 0 8px 25px rgba(0, 80, 120, 0.15);
+}
+
+.PortadaSobre h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.PortadaSobre p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* PRESENTACIÓN DEL EQUIPO */
+
+.Presentacion,
+.Historia {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin: 55px 0;
+}
+
+.TextoSobre,
+.TextoHistoria {
+    flex: 1;
+}
+
+.TextoSobre h2,
+.TextoHistoria h2 {
+    color: #07518b;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.TextoSobre p,
+.TextoHistoria p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 17px;
+}
+
+/* IMÁGENES */
+
+.ImagenSobre,
+.ImagenHistoria {
+    flex: 1;
+}
+
+.ImagenSobre img,
+.ImagenHistoria img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 8px 22px rgba(0, 70, 110, 0.15);
+}
+
+/* VIDEO */
+
+.VideoSobre {
+    text-align: center;
+    background: #eaf7fb;
+    padding: 40px 25px;
+    border-radius: 20px;
+    margin: 55px 0;
+}
+
+.VideoSobre h2 {
+    color: #07518b;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.VideoSobre p {
+    max-width: 750px;
+    margin: 0 auto 25px;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+.VideoSobre video {
+    width: 100%;
+    max-width: 850px;
+    max-height: 480px;
+    border-radius: 15px;
+    background: #000;
+    box-shadow: 0 8px 25px rgba(0, 50, 80, 0.18);
+}
+
+/* TARJETA DE VISIÓN */
+
+.TarjetaSobre {
+    background: white;
+    padding: 30px;
+    margin: 40px 0;
+    border-radius: 16px;
+    border-left: 6px solid #00b5a5;
+    box-shadow: 0 5px 20px rgba(0, 70, 110, 0.10);
+}
+
+.TarjetaSobre h2 {
+    color: #07518b;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.TarjetaSobre p {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* VALORES */
+
+.Valores {
+    text-align: center;
+    margin: 65px 0;
+}
+
+.Valores h2 {
+    color: #07518b;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.Valores > p {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+.ListaValores {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.ListaValores > div {
+    background: white;
+    padding: 25px 20px;
+    border-radius: 15px;
+    border-top: 5px solid #00b5a5;
+    box-shadow: 0 5px 18px rgba(0, 70, 110, 0.10);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ListaValores > div:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 70, 110, 0.16);
+}
+
+.ListaValores h3 {
+    color: #07518b;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.ListaValores p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* MENSAJE FINAL */
+
+.MensajeSobre {
+    text-align: center;
+    background: linear-gradient(135deg, #e5f7f4, #eaf7fb);
+    padding: 40px 25px;
+    border-radius: 20px;
+    margin: 55px 0 25px;
+}
+
+.MensajeSobre h2 {
+    color: #07518b;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.MensajeSobre p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* DISEÑO RESPONSIVO */
+
+@media (max-width: 900px) {
+    .ListaValores {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .Presentacion,
+    .Historia {
+        gap: 25px;
+    }
+
+    .ImagenSobre img,
+    .ImagenHistoria img {
+        height: 280px;
+    }
+}
+
+@media (max-width: 650px) {
+    .Sobre {
+        padding: 20px 15px;
+    }
+
+    .PortadaSobre {
+        padding: 45px 20px;
+    }
+
+    .PortadaSobre h1 {
+        font-size: 32px;
+    }
+
+    .PortadaSobre p {
+        font-size: 16px;
+    }
+
+    .Presentacion,
+    .Historia {
+        flex-direction: column;
+        margin: 35px 0;
+    }
+
+    .Historia .ImagenHistoria {
+        order: 2;
+    }
+
+    .Historia .TextoHistoria {
+        order: 1;
+    }
+
+    .ImagenSobre,
+    .ImagenHistoria {
+        width: 100%;
+    }
+
+    .ImagenSobre img,
+    .ImagenHistoria img {
+        height: auto;
+        max-height: 350px;
+    }
+
+    .TextoSobre h2,
+    .TextoHistoria h2,
+    .VideoSobre h2,
+    .Valores h2,
+    .MensajeSobre h2 {
+        font-size: 26px;
+    }
+
+    .ListaValores {
+        grid-template-columns: 1fr;
+    }
+
+    .VideoSobre {
+        padding: 30px 15px;
+    }
+
+    .TarjetaSobre {
+        padding: 25px 20px;
+    }
+}

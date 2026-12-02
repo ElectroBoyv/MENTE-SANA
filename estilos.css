@@ -1,0 +1,2827 @@
+/* Eliminar márgenes predeterminados */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+}
+
+body {
+    background: linear-gradient(135deg,
+            #f4fbff,
+            #ffffff);
+}
+
+
+h1 {
+
+    color: #0f4a81;
+    font-size: 50px;
+    font-family: Arial, sans-serif;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+h5 {
+    font-family: Arial, sans-serif;
+    color: #234297;
+    text-align: left;
+    font-size: 27px;
+}
+
+h3 {
+    color: #42484e;
+    font-size: 22px;
+    font-family: Arial, sans-serif;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+
+p {
+    color: #222a2c;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: justify;
+}
+
+h2 {
+    color: #38484d;
+
+    font-family: Arial, sans-serif;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+
+/* Barra de navegación */
+.Navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 12px 30px;
+    background-color: #BFEAF5;
+}
+
+.Menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.Menu li a {
+    display: block;
+    white-space: nowrap;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+    padding: 14px 16px;
+    border-radius: 6px;
+    color: #18364a;
+    transition: 0.3s;
+}
+
+.Menu li a:hover {
+    background-color: #00b98a;
+    color: white;
+}
+
+/* Logo */
+.Logo img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Nombre de la empresa */
+
+.NombreEmpresa {
+    margin-left: 12px;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.NombreEmpresa p {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.NombrePrincipal {
+    font-size: 23px;
+    font-weight: 800;
+    color: #07558a;
+    letter-spacing: -0.5px;
+}
+
+.NombreMarca {
+    font-size: 19px;
+    font-weight: 700;
+    color: #2b9b8f;
+    letter-spacing: 3px;
+}
+
+.NombreSubtitulo {
+    font-size: 12px;
+    font-weight: 500;
+    color: #64748b;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-top: 3px;
+}
+
+
+/* Menú horizontal */
+.Menu {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+    margin: 0 0 0 auto;
+    padding: 0;
+}
+
+/* Enlaces */
+.Menu a {
+    display: block;
+    text-decoration: none;
+    color: #333333;
+    font-size: 23px;
+    font-family: Arial, sans-serif;
+    padding: 14px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+/* Página activa */
+.Menu a.Activo {
+    background-color: #00b881;
+    color: white;
+}
+
+/* Efecto al pasar el cursor */
+.Menu a:hover {
+    background-color: #1b755a;
+    color: white;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 600px) {
+    .Navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .NombreMarca,
+    .NombrePrincipal,
+    .NombreSubtitulo {
+        text-align: center;
+    }
+
+    .Menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+
+
+
+/* Adaptación a celulares */
+@media (max-width: 600px) {
+    .Navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .Menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+
+/* Contenedor del texto y la imagen */
+.Contenido {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 30px;
+}
+
+/* Texto a la izquierda */
+.Texto {
+    flex: 1;
+}
+
+/* Imagen a la derecha */
+.Contenido img {
+    width: 400px;
+    height: auto;
+    border-radius: 15px;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 700px) {
+    .Contenido {
+        flex-direction: column;
+    }
+
+    .Contenido img {
+        width: 100%;
+        max-width: 400px;
+    }
+}
+
+.ContenedorBoton {
+    margin: 20px 30px;
+}
+
+.Boton {
+    background-color: #00b881;
+    color: white;
+    border: none;
+    padding: 13px 90px;
+    font-size: 25px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.ContenedorTemas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+
+.TarjetaTemas {
+    background-color: #e3f5fc;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    margin: 20px auto;
+    max-width: 320px;
+    font-family: Arial, sans-serif;
+    color: #234297;
+    text-align: center;
+    font-size: 27px;
+    margin: 0 0 70px;
+
+}
+
+.CardText {
+    color: #344854;
+    font-size: 20px;
+    margin: 10px 15px 70px;
+
+}
+
+.TarjetaTemas .CardImagen {
+    display: block;
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    margin: 10px auto 20px;
+}
+
+.BtnCard {
+    display: inline-block;
+    background-color: #00b881;
+    color: white;
+    padding: 12px 35px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+}
+
+
+/* =====================================
+   CONTENEDORES DE LOS CONSEJOS
+===================================== */
+
+.MiContenedor {
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    max-width: 1400px;
+    min-height: 70px;
+
+    margin: 0 0 15px 0;
+    padding: 10px 15px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #e3f5fc;
+    background-color: #cfe8f7;
+
+    gap: 15px;
+    border-radius: 10px;
+}
+
+
+/* IMÁGENES DE LOS CONSEJOS */
+
+.MiContenedor .ImagenMiContenedor {
+    display: block;
+
+    width: 100px;
+    height: 100px;
+
+    object-fit: contain;
+
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+
+.MiContenedor .ImagenNumeroMiContenedor {
+    display: block;
+
+    width: 100px;
+    height: 100px;
+
+    object-fit: contain;
+
+    margin-right: auto;
+    flex-shrink: 0;
+}
+
+
+/* TEXTO DE LOS CONSEJOS */
+
+.MiContenedor .TextoRecomendacion {
+    flex: 1;
+    text-align: left;
+}
+
+
+/* =====================================
+   BOTÓN REALIZAR ACTIVIDAD
+===================================== */
+
+.ContenedorBoton {
+    text-align: center;
+    margin: 30px 0;
+}
+
+
+.BotonConsejos {
+    display: block;
+
+    background-color: #00b881;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 12px 40px;
+
+    font-size: 23px;
+    font-weight: bold;
+
+    margin: 0 auto;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+
+.BotonConsejos:hover {
+    background-color: #009b6d;
+    transform: scale(1.03);
+}
+
+
+/* =====================================
+   VENTANA EMERGENTE
+===================================== */
+
+.ModalVideo {
+    display: none;
+
+    position: fixed;
+    z-index: 1000;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.75);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+
+/* CONTENIDO DE LA VENTANA */
+
+.ContenidoVideo {
+    position: relative;
+
+    background-color: white;
+
+    width: 100%;
+    max-width: 750px;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    text-align: center;
+    box-sizing: border-box;
+
+    animation: Aparecer 0.3s ease;
+}
+
+
+/* TÍTULO */
+
+.ContenidoVideo h2 {
+    color: #00a878;
+    font-size: 28px;
+
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+
+/* DESCRIPCIÓN */
+
+.ContenidoVideo p {
+    color: #555;
+    font-size: 16px;
+    text-align: center;
+
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   BOTÓN CERRAR
+===================================== */
+
+.CerrarVideo {
+    position: absolute;
+
+    top: 8px;
+    right: 15px;
+
+    background: none;
+    border: none;
+
+    font-size: 38px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    color: #555;
+
+    transition: color 0.3s;
+}
+
+
+.CerrarVideo:hover {
+    color: #00b881;
+}
+
+
+/* =====================================
+   CONTENEDOR DEL VIDEO
+===================================== */
+
+.ContenedorVideo {
+    position: relative;
+
+    width: 100%;
+
+    padding-bottom: 56.25%;
+    height: 0;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    background-color: black;
+}
+
+
+/* VIDEO */
+
+.ContenedorVideo video {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    background-color: black;
+}
+
+
+/* =====================================
+   ANIMACIÓN DE LA VENTANA
+===================================== */
+
+@keyframes Aparecer {
+
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE PARA CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    .MiContenedor {
+        width: 100%;
+
+        padding: 10px;
+        gap: 8px;
+    }
+
+
+    .MiContenedor .ImagenMiContenedor,
+    .MiContenedor .ImagenNumeroMiContenedor {
+        width: 55px;
+        height: 55px;
+    }
+
+
+    .MiContenedor .TextoRecomendacion h5 {
+        font-size: 14px;
+    }
+
+
+    .MiContenedor .TextoRecomendacion p {
+        font-size: 12px;
+    }
+
+    .BotonConsejos {
+        font-size: 18px;
+        padding: 12px 30px;
+    }
+
+
+    .ContenidoVideo {
+        padding: 25px 15px 15px;
+    }
+
+
+    .ContenidoVideo h2 {
+        font-size: 21px;
+    }
+
+
+    .ContenidoVideo p {
+        font-size: 14px;
+    }
+
+}
+
+
+/* CONTENEDOR PRINCIPAL */
+
+
+.ContenidoAyuda {
+    display: grid;
+    grid-template-columns: minmax(0, 570px) minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    gap: 20px 35px;
+    align-items: start;
+    padding: 20px 15px;
+}
+
+/* IMAGEN */
+.ImagenAyuda {
+    grid-column: 1;
+    grid-row: 1 / 3;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding-top: 35px;
+}
+
+.ImagenAyuda img {
+    width: 400px;
+    height: 400px;
+    object-fit: contain;
+}
+
+/* TEXTO */
+.TextoAyuda {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.TextoAyuda h1 {
+    color: #00558b;
+    font-size: 50px;
+    margin: 0 0 2px 0;
+}
+
+.TextoAyuda h3 {
+
+
+    margin: 0 0 15px 0;
+    line-height: 1.4;
+    color: #42484e;
+    font-size: 24px;
+    font-family: Arial, sans-serif;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.TextoAyuda p {
+    color: #354653;
+    font-size: 20px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.FormularioAyuda {
+    grid-column: 2;
+    grid-row: 2;
+
+    width: 100%;
+    max-width: 600px;
+
+    background: #c9eeea;
+    border: 1px solid #00bbaa;
+    border-radius: 12px;
+
+    padding: 18px 22px;
+    box-sizing: border-box;
+}
+
+/* Organización */
+.FormularioAyuda form {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+/* Filas */
+.FormularioAyuda .FilaCampo {
+    display: grid;
+    grid-template-columns: 155px 1fr;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+/* Etiquetas */
+.FormularioAyuda label {
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    color: #354653;
+}
+
+/* Campos */
+.FormularioAyuda input,
+.FormularioAyuda select,
+.FormularioAyuda textarea {
+    width: 100%;
+    padding: 10px;
+
+    background-color: white;
+    border: 1px solid #b8cbd3;
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+
+    color: #354653;
+    box-sizing: border-box;
+
+    transition: 0.3s;
+}
+
+/* Efecto al seleccionar */
+.FormularioAyuda input:focus,
+.FormularioAyuda select:focus,
+.FormularioAyuda textarea:focus {
+    outline: none;
+    border-color: #00b5a5;
+    box-shadow: 0 0 6px rgba(0, 181, 165, 0.35);
+}
+
+/* Botón */
+.FormularioAyuda .FilaBoton {
+    display: grid;
+    grid-template-columns: 270px 1fr;
+    gap: 12px;
+}
+
+.FormularioAyuda .BotonAyuda {
+    grid-column: 2;
+    width: 130px;
+
+    padding: 11px;
+    background: #00b5a5;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.FormularioAyuda ::placeholder {
+    font-size: 16px;
+}
+
+.FormularioAyuda .BotonAyuda:hover {
+    background: #009b90;
+}
+
+.FormularioAyuda .Consentimiento {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+    margin: 15px 0;
+    box-sizing: border-box;
+}
+
+.FormularioAyuda .Consentimiento input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    flex: 0 0 18px;
+    margin: 3px 0 0;
+    padding: 0;
+    accent-color: #00b3a4;
+}
+
+.FormularioAyuda .Consentimiento label {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    line-height: 1.5;
+}
+
+/* =================================
+   TABLETS
+================================= */
+
+@media (max-width: 900px) {
+
+    .ContenidoAyuda {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .ImagenAyuda img {
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+    }
+
+    .TextoAyuda h1 {
+        font-size: 38px;
+    }
+
+    .TextoAyuda h3 {
+        font-size: 23px;
+    }
+
+    .TextoAyuda p {
+        font-size: 17px;
+    }
+
+    .FormularioAyuda {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .FormularioAyuda .FilaCampo {
+        grid-template-columns: 120px minmax(0, 1fr);
+    }
+
+    .FormularioAyuda .FilaBoton {
+        grid-template-columns: 120px minmax(0, 1fr);
+    }
+}
+
+
+/* =================================
+   CELULARES
+================================= */
+
+@media (max-width: 700px) {
+
+    .ContenidoAyuda {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    /* IMAGEN */
+
+    .ImagenAyuda {
+        grid-column: 1;
+        grid-row: auto;
+        padding: 0;
+        justify-content: center;
+    }
+
+    .ImagenAyuda img {
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+    }
+
+    /* TEXTO */
+
+    .TextoAyuda {
+        grid-column: 1;
+        grid-row: auto;
+        text-align: center;
+        padding: 0 5px;
+    }
+
+    .TextoAyuda h1 {
+        font-size: 34px;
+        margin-bottom: 8px;
+    }
+
+    .TextoAyuda h3 {
+        font-size: 21px;
+        line-height: 1.4;
+    }
+
+    .TextoAyuda p {
+        font-size: 16px;
+        line-height: 1.6;
+        text-align: justify;
+    }
+
+    /* FORMULARIO */
+
+    .FormularioAyuda {
+        grid-column: 1;
+        grid-row: auto;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        padding: 20px 15px;
+        border-radius: 10px;
+    }
+
+    .FormularioAyuda form {
+        gap: 16px;
+        width: 100%;
+    }
+
+    .FormularioAyuda .FilaCampo {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 7px;
+    }
+
+    .FormularioAyuda label {
+        font-size: 15px;
+        font-weight: bold;
+    }
+
+    .FormularioAyuda input,
+    .FormularioAyuda select,
+    .FormularioAyuda textarea {
+        width: 100%;
+        min-height: 43px;
+        font-size: 15px;
+        padding: 11px;
+    }
+
+    .FormularioAyuda textarea {
+        min-height: 100px;
+        resize: vertical;
+    }
+
+    /* BOTÓN */
+
+    .FormularioAyuda .FilaBoton {
+        display: flex;
+        justify-content: center;
+    }
+
+    .FormularioAyuda .BotonAyuda {
+        width: 100%;
+        padding: 13px;
+        font-size: 16px;
+    }
+
+    /* FOOTER */
+
+    footer {
+        padding: 14px 8px;
+        font-size: 13px;
+    }
+}
+
+
+/* =================================
+   CELULARES PEQUEÑOS
+================================= */
+
+@media (max-width: 400px) {
+
+    .ContenidoAyuda {
+        padding: 10px;
+        gap: 15px;
+    }
+
+    .ImagenAyuda img {
+        max-width: 230px;
+    }
+
+    .TextoAyuda h1 {
+        font-size: 29px;
+    }
+
+    .TextoAyuda h3 {
+        font-size: 19px;
+    }
+
+    .TextoAyuda p {
+        font-size: 14px;
+    }
+
+    .FormularioAyuda {
+        padding: 15px 12px;
+    }
+
+    .FormularioAyuda label {
+        font-size: 14px;
+    }
+}
+
+.InformacionFisica {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding: 20px;
+    align-items: start;
+}
+
+.ContenidoIzquierdo {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.EncabezadoFisica {
+    text-align: left;
+}
+
+.InformacionEncabezado {
+    width: 100%;
+    height: 80px;
+    background-color: #23a39d;
+    border-radius: 12px;
+    margin-top: 20px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.InformacionEncabezado h1 {
+    color: #ffff;
+    font-size: 28px;
+}
+
+.InformacionFisicaAbajo {
+    width: 100%;
+    height: 576px;
+    background-color: #ffffff;
+    border-radius: 0 0 12px 12px;
+    margin-top: -30px;
+    border-style: solid;
+    border-color: #23a39d;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.ContenedorImagenFisica {
+    display: flex;
+    flex-direction: column;
+    margin-left: -10px;
+    margin-top: -200px;
+}
+
+.InformacionFisicaTexto {
+    margin-top: -10px;
+    margin-left: 15px;
+}
+
+.PequenosHabitos {
+    position: relative;
+    width: 600px;
+    min-width: 600px;
+    height: 100px;
+    box-sizing: border-box;
+    background-color: #8ae1eb56;
+    border-radius: 12px;
+    margin-top: 20px;
+    margin-left: -250px;
+}
+
+.PequenosHabitos h7 {
+    display: inline-block;
+    font-size: 15px;
+    color: #222a2c;
+    margin-top: -13px;
+
+}
+
+.ManzanaImagen {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 10px;
+}
+
+.ImgPrincipalFisica {
+    width: 250px;
+
+}
+
+.CalculadoraImc {
+    width: 100%;
+    height: 800px;
+    background-color: #ffff;
+    border-radius: none;
+    margin-top: -20px;
+    border-style: solid;
+    border-color: #23a39d;
+    box-sizing: border-box;
+    padding: 25px;
+    border-radius: 0 0 12px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.CalculadoraImc h3 {
+    font-size: 18px;
+    margin-top: 0;
+}
+
+.PesoImagen {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 10px;
+}
+
+.ImgPeso {
+    width: 80px;
+
+}
+
+.FilaPeso {
+    display: flex;
+    flex-direction: column;
+    margin-left: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 19px;
+    color: #2166ce;
+
+}
+
+.Rangos {
+    display: flex;
+    flex-direction: column;
+    margin-left: -430px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 19px;
+    color: #2166ce;
+
+}
+
+.ContenedorRangosImagen {
+    display: flex;
+    flex-direction: column;
+    margin-left: -430px;
+}
+
+.RangosImg {
+    width: 300px;
+    margin-left: 130px;
+}
+
+.FilaPeso input {
+    width: 95%;
+    padding: 10px;
+
+    background-color: white;
+    border: 1px solid #b8cbd3;
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+
+    color: #354653;
+    box-sizing: border-box;
+
+    transition: 0.3s;
+}
+
+.Peso {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+    background-color: #8ae1eb56;
+    width: 100%;
+    min-height: 100px;
+    border-radius: 12px;
+}
+
+.Estatura {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+    background-color: #8ae1eb56;
+    width: 100%;
+    min-height: 100px;
+    border-radius: 12px;
+}
+
+.ImcResultado {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+    background-color: #8ae1eb56;
+    width: 100%;
+    min-height: 100px;
+    border-radius: 12px;
+}
+
+.BtnCalcularImc {
+    margin-top: 20px;
+    width: 100%;
+    height: 50px;
+    border-radius: 12px;
+    background-color: #00b881;
+    color: #ffff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    border: none;
+
+}
+
+.BtnCalcularImc :hover {
+    background-color: #1b755a;
+
+}
+
+.CalculadoraImcTitulo {
+    width: 100%;
+    height: 80px;
+    background-color: #23a39d;
+    border-radius: 12px;
+    margin-top: 20px;
+
+    display: flex;
+    align-items: center;
+}
+
+.Resultado {
+    background-color: #00558b;
+}
+
+.CalculadoraImcTitulo h1 {
+    color: #ffffff;
+    font-size: 28px;
+    margin: 0;
+    padding-left: 10px;
+    transform: translateY(-6px);
+}
+
+
+/* Bajo peso */
+.BajoPeso {
+    border: 2px solid #50565a;
+    background-color: #4a4e52;
+    border-radius: 12px;
+    color: #ffff;
+    width: 90%;
+}
+
+/* Peso saludable */
+.PesoSaludable {
+    border: 2px solid #2ecc71;
+    background-color: #45e437;
+    border-radius: 12px;
+    width: 90%;
+    color: #ffff;
+}
+
+/* Sobrepeso */
+.Sobrepeso {
+    border: 2px solid #f1c40f;
+    color: #ffff;
+    width: 90%;
+    background-color: #dfd110;
+    border-radius: 12px;
+}
+
+/* Obesidad */
+.Obesidad {
+    border: 2px solid #e74c3c;
+    color: #ffff;
+    width: 90%;
+    background-color: #e04119;
+    border-radius: 12px;
+}
+
+.InformacionFisicaTexto h4 {
+    display: inline-block;
+    background-color: #00b5a5;
+    font-size: 15px;
+    color: #ffff;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    text-align: center;
+    margin: 7px;
+
+}
+
+.InformacionFisicaTexto h3 {
+    display: inline-block;
+    font-size: 15px;
+    color: #222a2c;
+    margin-top: 0px;
+}
+
+
+/* =================================
+   FOOTER GENERAL
+================================= */
+
+/* ========================================= */
+/* FOOTER */
+/* ========================================= */
+
+footer {
+    background-color: #e5eaeb;
+    padding: 22px 15px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: #526b7a;
+}
+
+.FooterMarca {
+    font-size: 22px;
+    font-weight: bold;
+    color: #07558a;
+}
+
+.FooterMarca span {
+    color: #009d91;
+    font-size: 20px;
+    margin-left: 5px;
+}
+
+.FooterFrase {
+    font-size: 18px;
+    margin: 10px 0 15px;
+    text-align: center;
+}
+
+.FooterLinea {
+    width: 1200px;
+    height: 1px;
+    background-color: #c1d3da;
+    margin: 0 auto 12px;
+}
+
+
+.FooterCopy {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 14px;
+}
+
+/* =========================================
+   SALUD FÍSICA - RESPONSIVE PARA TABLETS
+   No modifica el diseño de computadora
+========================================= */
+
+@media (max-width: 900px) {
+
+    .InformacionFisica {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+        padding: 15px;
+    }
+
+    .ContenidoIzquierdo {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .InformacionEncabezado {
+        height: auto;
+        min-height: 80px;
+    }
+
+    .InformacionFisicaAbajo {
+        height: auto;
+        min-height: 400px;
+        margin-top: -30px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .ContenedorImagenFisica {
+        margin: 0;
+        align-items: center;
+    }
+
+    .InformacionFisicaTexto {
+        margin: 0;
+        flex: 1 1 250px;
+        min-width: 0;
+    }
+
+    .PequenosHabitos {
+        width: 100%;
+        min-width: 0;
+        height: auto;
+        min-height: 100px;
+        margin: 20px 0 0;
+        padding: 12px;
+    }
+
+    .ImgPrincipalFisica {
+        width: 100%;
+        max-width: 250px;
+        height: auto;
+    }
+
+    .CalculadoraImc {
+        height: auto;
+        min-height: 700px;
+        margin-top: 0;
+        padding: 20px;
+    }
+
+    .FilaPeso {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .Rangos,
+    .ContenedorRangosImagen {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .RangosImg {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        margin: 10px auto;
+    }
+
+    .CalculadoraImcTitulo {
+        height: auto;
+        min-height: 80px;
+        padding: 15px;
+    }
+
+    .CalculadoraImcTitulo h1 {
+        font-size: 26px;
+    }
+}
+
+
+/* =========================================
+   SALUD FÍSICA - RESPONSIVE PARA CELULARES
+========================================= */
+
+@media (max-width: 700px) {
+
+    .InformacionFisica {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 10px;
+        gap: 25px;
+    }
+
+    .ContenidoIzquierdo {
+        width: 100%;
+        gap: 15px;
+    }
+
+    .EncabezadoFisica,
+    .InformacionEncabezado,
+    .InformacionFisicaAbajo {
+        width: 100%;
+    }
+
+    .InformacionEncabezado {
+        min-height: 65px;
+        height: auto;
+        padding: 15px;
+        margin-top: 10px;
+    }
+
+    .InformacionEncabezado h1 {
+        font-size: 23px;
+        margin: 0;
+    }
+
+    .InformacionFisicaAbajo {
+        height: auto;
+        min-height: 0;
+        margin-top: -15px;
+        padding: 15px;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .ContenedorImagenFisica {
+        margin: 0;
+        width: 100%;
+        align-items: center;
+    }
+
+    .ImgPrincipalFisica {
+        width: 100%;
+        max-width: 220px;
+        height: auto;
+    }
+
+    .InformacionFisicaTexto {
+        width: 100%;
+        margin: 0;
+    }
+
+    .InformacionFisicaTexto h3 {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .InformacionFisicaTexto h4 {
+        margin: 5px;
+        flex-shrink: 0;
+    }
+
+    .PequenosHabitos {
+        width: 100%;
+        min-width: 0;
+        height: auto;
+        min-height: 100px;
+        margin: 15px 0 0;
+        padding: 12px;
+    }
+
+    .PequenosHabitos h7 {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .ManzanaImagen {
+        height: auto;
+        padding: 5px;
+    }
+
+    /* CALCULADORA */
+
+    .CalculadoraImc {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        margin-top: 0;
+        padding: 15px;
+        align-items: stretch;
+    }
+
+    .CalculadoraImcTitulo {
+        width: 100%;
+        height: auto;
+        min-height: 65px;
+        margin-top: 10px;
+        padding: 12px;
+    }
+
+    .CalculadoraImcTitulo h1 {
+        font-size: 22px;
+        padding-left: 0;
+        transform: none;
+        margin: 0;
+    }
+
+    .CalculadoraImc h3 {
+        font-size: 16px;
+        line-height: 1.4;
+    }
+
+    .Peso,
+    .Estatura,
+    .ImcResultado {
+        width: 100%;
+        min-height: 90px;
+        height: auto;
+        margin-top: 15px;
+        padding: 10px;
+    }
+
+    .FilaPeso {
+        width: 100%;
+        margin-left: 0;
+        font-size: 16px;
+    }
+
+    .FilaPeso input {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .Rangos {
+        width: 100%;
+        margin: 10px 0;
+        font-size: 16px;
+    }
+
+    .ContenedorRangosImagen {
+        width: 100%;
+        margin: 0;
+        align-items: center;
+    }
+
+    .RangosImg {
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        margin: 10px auto;
+    }
+
+    .BtnCalcularImc {
+        width: 100%;
+        min-height: 48px;
+        height: auto;
+        font-size: 16px;
+    }
+
+    .BajoPeso,
+    .PesoSaludable,
+    .Sobrepeso,
+    .Obesidad {
+        width: 100%;
+        padding: 8px;
+    }
+}
+
+
+/* =========================================
+   CELULARES PEQUEÑOS
+========================================= */
+
+@media (max-width: 400px) {
+
+    .InformacionFisica {
+        padding: 7px;
+    }
+
+    .InformacionEncabezado h1 {
+        font-size: 20px;
+    }
+
+    .InformacionFisicaAbajo {
+        padding: 12px;
+    }
+
+    .InformacionFisicaTexto h3 {
+        font-size: 14px;
+    }
+
+    .PequenosHabitos {
+        padding: 10px;
+    }
+
+    .CalculadoraImc {
+        padding: 12px;
+    }
+
+    .CalculadoraImcTitulo h1 {
+        font-size: 19px;
+    }
+
+    .RangosImg {
+        max-width: 240px;
+    }
+
+    .FilaPeso {
+        font-size: 15px;
+    }
+}
+
+
+/* Evitar desbordamientos en pantallas pequeñas */
+
+@media (max-width: 700px) {
+
+    .InformacionFisica,
+    .ContenidoIzquierdo,
+    .InformacionFisicaAbajo,
+    .CalculadoraImc,
+    .PequenosHabitos {
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .InformacionFisica img,
+    .CalculadoraImc img {
+        max-width: 100%;
+        object-fit: contain;
+    }
+}
+
+
+/* =========================================
+   CORRECCIONES TABLET Y CELULAR
+========================================= */
+
+/* TABLETS */
+@media (min-width: 701px) and (max-width: 900px) {
+
+    .InformacionFisica {
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+        padding: 12px;
+    }
+
+    .ContenidoIzquierdo,
+    .EncabezadoFisica,
+    .InformacionEncabezado,
+    .InformacionFisicaAbajo {
+        width: 100%;
+    }
+
+    .InformacionEncabezado {
+        height: 80px;
+    }
+
+    .InformacionFisicaAbajo {
+        min-height: 450px;
+    }
+
+    .CalculadoraImc {
+        width: 100%;
+    }
+
+    .Peso,
+    .Estatura,
+    .ImcResultado {
+        width: 100%;
+    }
+
+    .FilaPeso {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
+/* CELULARES */
+@media (max-width: 700px) {
+
+    /* CONTENEDOR DE INFORMACIÓN */
+
+    .InformacionFisica {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 5px;
+        gap: 20px;
+    }
+
+    .ContenidoIzquierdo {
+        width: 100%;
+    }
+
+    .EncabezadoFisica {
+        width: 100%;
+    }
+
+    .InformacionEncabezado {
+        width: 100%;
+        height: auto;
+        min-height: 80px;
+        margin-top: 10px;
+    }
+
+    .InformacionFisicaAbajo {
+        width: 100%;
+        min-height: 0;
+        height: auto;
+    }
+
+    /* CALCULADORA */
+
+    .CalculadoraImc {
+        width: 100%;
+        padding: 12px;
+        align-items: stretch;
+    }
+
+    /* ELEMENTOS CON IMÁGENES Y ETIQUETAS */
+
+    .Peso,
+    .Estatura,
+    .ImcResultado {
+        display: grid;
+        grid-template-columns: 85px minmax(0, 1fr);
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+        min-height: 100px;
+        height: auto;
+        padding: 10px;
+    }
+
+    .PesoImagen,
+    .ManzanaImagen {
+        width: 85px;
+        height: auto;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .ImgPeso {
+        width: 65px;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .FilaPeso {
+        width: 100%;
+        margin: 0;
+        font-size: 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 7px;
+    }
+
+    .FilaPeso input {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* RESULTADO */
+
+    .ImcResultado {
+        grid-template-columns: 85px minmax(0, 1fr);
+    }
+
+    .ImcResultado .Resultado {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    /* RANGOS */
+
+    .Rangos,
+    .ContenedorRangosImagen {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .RangosImg {
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        margin: 10px auto;
+    }
+}
+
+/* =========================================
+   TABLETS: CORRECCIÓN DE SALUD FÍSICA
+========================================= */
+
+@media (min-width: 701px) and (max-width: 900px) {
+
+    .InformacionFisica {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+        padding: 10px;
+        gap: 20px;
+    }
+
+    .ContenidoIzquierdo {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* CONTENEDOR SUPERIOR */
+
+    .EncabezadoFisica {
+        width: 100%;
+    }
+
+    .InformacionEncabezado {
+        width: 100%;
+        height: 80px;
+        margin-top: 10px;
+    }
+
+    .InformacionFisicaAbajo {
+        width: 100%;
+        height: auto;
+        min-height: 400px;
+        margin-top: -30px;
+        padding: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .ContenedorImagenFisica {
+        margin: 0;
+        width: 35%;
+        min-width: 180px;
+        align-items: center;
+    }
+
+    .ImgPrincipalFisica {
+        width: 100%;
+        max-width: 220px;
+        height: auto;
+    }
+
+    .InformacionFisicaTexto {
+        flex: 1;
+        min-width: 220px;
+        margin: 0;
+    }
+
+    .PequenosHabitos {
+        width: 100%;
+        min-width: 0;
+        height: auto;
+        min-height: 100px;
+        margin: 15px 0 0;
+        padding: 12px;
+    }
+
+    /* CALCULADORA */
+
+    .CalculadoraImc {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        margin-top: 0;
+        padding: 20px;
+        align-items: stretch;
+    }
+
+    .Peso,
+    .Estatura,
+    .ImcResultado {
+        display: grid;
+        grid-template-columns: 100px minmax(0, 1fr);
+        align-items: center;
+        gap: 15px;
+        width: 100%;
+        min-height: 110px;
+        height: auto;
+        padding: 12px;
+    }
+
+    .PesoImagen,
+    .ManzanaImagen {
+        width: 100px;
+        height: auto;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .ImgPeso {
+        width: 75px;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .FilaPeso {
+        width: 100%;
+        margin: 0;
+        font-size: 17px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .FilaPeso input {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .Rangos,
+    .ContenedorRangosImagen {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .RangosImg {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        margin: 10px auto;
+    }
+
+    .CalculadoraImcTitulo {
+        width: 100%;
+        min-height: 80px;
+        height: auto;
+    }
+
+    .CalculadoraImcTitulo h1 {
+        font-size: 26px;
+        transform: none;
+    }
+}
+
+
+
+/* ==============================
+   CONTENEDOR DEL TEST
+================================ */
+
+.TestEmocional {
+    max-width: 1250px;
+    width: 100%;
+
+    margin: 40px auto;
+    padding: 20px;
+
+    color: #263b3a;
+}
+
+
+/* ==============================
+   INTRODUCCIÓN
+================================ */
+
+.TestIntro {
+    margin-bottom: 35px;
+}
+
+.TestIntro h1 {
+    color: #07518b;
+    font-size: 44px;
+    margin-bottom: 20px;
+}
+
+.TestIntro h3 {
+    color: #42484e;
+    ;
+    font-size: 24px;
+}
+
+.TestIntro p {
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.Aviso {
+    background: #e5f7f4;
+    border-left: 5px solid #00b5a5;
+    border-radius: 8px;
+
+    padding: 15px 20px;
+}
+
+
+/* ==============================
+   FORMULARIO Y NUMERACIÓN
+================================ */
+
+#formTest {
+    counter-reset: Pregunta;
+}
+
+.Instrucciones {
+    color: #07518b;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* ==============================
+   TARJETAS DE PREGUNTAS
+================================ */
+
+.Pregunta {
+    counter-increment: Pregunta;
+
+    background: #c9eaf7;
+    border: none;
+    border-radius: 12px;
+
+    padding: 25px 28px;
+    margin: 30px 0;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr) minmax(0, 1fr);
+
+    gap: 12px 18px;
+
+    min-width: 0;
+    width: 100%;
+}
+
+
+/* ==============================
+   TÍTULO DENTRO DE LA TARJETA
+================================ */
+
+.TituloPregunta {
+    grid-column: 1 / -1;
+
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    color: #07518b;
+
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    font-weight: bold;
+
+    margin-bottom: 15px;
+
+    width: 100%;
+    min-width: 0;
+}
+
+
+/* ==============================
+   CÍRCULO NUMERADO
+================================ */
+
+.TituloPregunta::before {
+    content: counter(Pregunta);
+
+    width: 78px;
+    height: 78px;
+    min-width: 78px;
+
+    flex-shrink: 0;
+
+    background: #00b5a5;
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: Arial, sans-serif;
+    font-size: 43px;
+    font-weight: normal;
+}
+
+
+/* ==============================
+   RESPUESTAS
+================================ */
+
+.Pregunta label {
+    background: white;
+
+    border: 2px solid transparent;
+    border-radius: 9px;
+
+    padding: 14px 16px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #07518b;
+
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+
+    min-width: 0;
+}
+
+
+/* EFECTO HOVER */
+
+.Pregunta label:hover {
+    background: #e9f9f6;
+    border-color: #00b5a5;
+}
+
+
+/* RADIO BUTTON */
+
+.Pregunta input {
+    accent-color: #00b5a5;
+
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+
+    cursor: pointer;
+}
+
+
+/* ==============================
+   BOTÓN PRINCIPAL
+================================ */
+
+.BtnTest {
+    display: block;
+
+    margin: 30px auto;
+
+    background: #00b5a5;
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    padding: 15px 32px;
+
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.BtnTest:hover {
+    background: #008f83;
+    transform: translateY(-2px);
+}
+
+
+/* ==============================
+   CUADRO DE RESULTADOS
+================================ */
+
+.Resultado {
+    background: #e5f7f4;
+
+    border: 2px solid #00b5a5;
+    border-radius: 16px;
+
+    padding: 35px;
+    margin-top: 40px;
+
+    text-align: center;
+    color: #263b3a;
+}
+
+.Resultado h2 {
+    color: #07518b;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.Puntaje {
+    color: #009f91;
+
+    font-size: 58px;
+    font-weight: bold;
+
+    margin: 20px 0;
+    text-align: center;
+}
+
+.Resultado h3 {
+    color: #07518b;
+    font-size: 25px;
+
+    margin-bottom: 15px;
+}
+
+.Resultado p {
+    font-size: 18px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+
+/* ==============================
+   FUENTE DEL CUESTIONARIO
+================================ */
+
+.FuenteTest {
+    text-align: center;
+
+    margin-top: 35px;
+
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.FuenteTest a {
+    color: #008f83;
+    font-weight: bold;
+}
+
+/* FUENTE DEL TEST EMOCIONAL */
+
+.FuenteTest {
+    max-width: 850px;
+    margin: 35px auto 20px;
+    padding: 22px 25px;
+
+    background: #e5f7f4;
+    border-left: 5px solid #00b5a5;
+    border-radius: 10px;
+
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Texto principal */
+.FuenteTest p {
+    color: #07518b;
+    font-size: 16px;
+    line-height: 1.6;
+
+    margin: 8px 0;
+}
+
+/* Nota educativa */
+.FuenteTest .NotaTest {
+    color: #526b6a;
+    font-size: 14px;
+}
+
+/* Enlace oficial */
+.FuenteTest .EnlaceFuente {
+    display: inline-block;
+
+    margin-top: 12px;
+    padding: 10px 20px;
+
+    background: #00b5a5;
+    color: white;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+/* Efecto del enlace */
+.FuenteTest .EnlaceFuente:hover {
+    background: #008f83;
+    transform: translateY(-2px);
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+    .FuenteTest {
+        padding: 18px 15px;
+    }
+
+    .FuenteTest p {
+        font-size: 14px;
+    }
+
+    .FuenteTest .EnlaceFuente {
+        font-size: 14px;
+        padding: 9px 15px;
+    }
+}
+
+
+/* ==============================
+   TABLET
+================================ */
+
+@media (max-width: 900px) {
+
+    .Navbar {
+        flex-wrap: wrap;
+    }
+
+    .Menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .TestIntro h1 {
+        font-size: 38px;
+    }
+
+}
+
+
+/* ==============================
+   CELULAR
+================================ */
+
+@media (max-width: 700px) {
+
+    .Navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .Menu {
+        gap: 8px;
+    }
+
+    .Menu li a {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .TestEmocional {
+        padding: 15px;
+        margin: 20px auto;
+    }
+
+    .TestIntro h1 {
+        font-size: 32px;
+    }
+
+    .TestIntro h3 {
+        font-size: 21px;
+    }
+
+    .TestIntro p {
+        font-size: 17px;
+    }
+
+    /* Una columna de respuestas en celular */
+    .Pregunta {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 20px;
+    }
+
+    /* Título de pregunta */
+    .TituloPregunta {
+        font-size: 21px;
+        gap: 15px;
+    }
+
+    /* Círculo más pequeño */
+    .TituloPregunta::before {
+        width: 58px;
+        height: 58px;
+        min-width: 58px;
+        font-size: 32px;
+    }
+
+    /* Respuestas */
+    .Pregunta label {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    /* Resultados */
+    .Resultado {
+        padding: 22px;
+    }
+
+    .Resultado h2 {
+        font-size: 27px;
+    }
+
+    .Puntaje {
+        font-size: 46px;
+    }
+
+    .Resultado h3 {
+        font-size: 22px;
+    }
+
+}
+
+
+/* ==============================
+   CELULARES PEQUEÑOS
+================================ */
+
+@media (max-width: 400px) {
+
+    .TestIntro h1 {
+        font-size: 28px;
+    }
+
+    .Pregunta {
+        padding: 15px;
+    }
+
+    .TituloPregunta {
+        font-size: 19px;
+        gap: 12px;
+    }
+
+    .TituloPregunta::before {
+        width: 50px;
+        height: 50px;
+        min-width: 50px;
+        font-size: 28px;
+    }
+
+    .Pregunta label {
+        font-size: 15px;
+    }
+
+}
+
+
+/*Quienes somos----------------------------*/
+
+
+/* ============================
+   ¿QUIÉNES SOMOS?
+   MENTE SANA AYAX
+============================ */
+
+.Sobre {
+    padding: 30px 6%;
+    background-color: #f5f9fb;
+    color: #354653;
+}
+
+/* PORTADA */
+
+.PortadaSobre {
+    background: linear-gradient(135deg, #cfe8f7, #d8f3f0);
+    text-align: center;
+    padding: 55px 20px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+}
+
+.PortadaSobre h1 {
+    color: #0f4a81;
+    font-size: 40px;
+    margin: 0 0 15px;
+}
+
+.PortadaSobre p {
+    text-align: center;
+    font-size: 19px;
+    color: #354653;
+    max-width: 850px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+/* PRESENTACIÓN E HISTORIA */
+
+.Presentacion,
+.Historia {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 50px 0;
+}
+
+.TextoSobre,
+.TextoHistoria {
+    flex: 1;
+}
+
+.TextoSobre h2,
+.TextoHistoria h2 {
+    color: #00558b;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.TextoSobre ul {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-size: 18px;
+
+    width: 100%;
+    margin: 7px 0;
+    padding-left: 20px;
+
+    text-align: left;
+    list-style-position: outside;
+    box-sizing: border-box;
+}
+
+.TextoSobre p,
+.TextoHistoria p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #354653;
+}
+
+.ImagenSobre,
+.ImagenHistoria {
+    flex: 1;
+}
+
+.ImagenSobre img,
+.ImagenHistoria img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(15, 74, 129, 0.12);
+}
+
+/* MISIÓN Y VISIÓN */
+
+.MisionVision {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 50px 0;
+}
+
+.TarjetaSobre {
+    background: linear-gradient(135deg, #e3f5fc, #e5f7f4);
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    border-top: 5px solid #23a39d;
+    box-shadow: 0 4px 15px rgba(15, 74, 129, 0.08);
+}
+
+.TarjetaSobre h2 {
+    color: #00558b;
+    font-size: 25px;
+}
+
+.TarjetaSobre p {
+    font-size: 17px;
+    line-height: 1.6;
+    text-align: center;
+    color: #354653;
+}
+
+/* VALORES */
+
+.Valores {
+    text-align: center;
+    margin: 55px 0;
+}
+
+.Valores>h2 {
+    color: #00558b;
+    font-size: 30px;
+}
+
+.Valores>p {
+    text-align: center;
+    font-size: 17px;
+    color: #354653;
+    line-height: 1.7;
+}
+
+.ListaValores {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.ListaValores div {
+    background-color: #ffffff;
+    padding: 25px 15px;
+    border-radius: 12px;
+    border-bottom: 4px solid #23a39d;
+    box-shadow: 0 4px 15px rgba(15, 74, 129, 0.08);
+    transition: transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.ListaValores div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(15, 74, 129, 0.14);
+}
+
+.ListaValores h3 {
+    color: #00558b;
+    font-size: 21px;
+}
+
+.ListaValores p {
+    font-size: 16px;
+    text-align: center;
+    line-height: 1.6;
+    color: #354653;
+}
+
+/* VIDEO DEL PROYECTO */
+
+.VideoSobre {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #cff3cf, #d8f3f0);
+    border-radius: 12px;
+    margin: 40px 0;
+}
+
+.VideoSobre h2 {
+    color: #0f4a81;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.VideoSobre p {
+    color: #354653;
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.VideoSobre video {
+    width: 80%;
+    max-width: 750px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(15, 74, 129, 0.15);
+}
+
+/* MENSAJE FINAL */
+
+.MensajeSobre {
+    background: linear-gradient(135deg, #23a39d, #168b99);
+    padding: 45px 20px;
+    text-align: center;
+    border-radius: 15px;
+    margin: 50px 0 20px;
+}
+
+.MensajeSobre h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.MensajeSobre p {
+    color: white;
+    font-size: 19px;
+    text-align: center;
+    line-height: 1.7;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .ListaValores {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .Sobre {
+        padding: 25px 4%;
+    }
+
+}
+
+/* CELULAR */
+
+@media (max-width: 700px) {
+
+    .Presentacion,
+    .Historia {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .ImagenSobre img,
+    .ImagenHistoria img {
+        height: 250px;
+    }
+
+    .PortadaSobre h1 {
+        font-size: 30px;
+    }
+
+    .TextoSobre h2,
+    .TextoHistoria h2 {
+        font-size: 25px;
+    }
+
+    .MensajeSobre h2 {
+        font-size: 25px;
+    }
+
+    .VideoSobre video {
+        width: 100%;
+    }
+
+    .MisionVision {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* CELULARES PEQUEÑOS */
+
+@media (max-width: 400px) {
+
+    .Sobre {
+        padding: 15px;
+    }
+
+    .PortadaSobre {
+        padding: 35px 15px;
+    }
+
+    .ListaValores {
+        grid-template-columns: 1fr;
+    }
+
+}
